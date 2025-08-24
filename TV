@@ -1,0 +1,8 @@
+```m3u
+‎#EXTM3U
+‎#EXTINF:-1 tvg-id="channel1" tvg-name="Channel 1" tvg-logo="http://logo.png" group-title="News",Channel 1
+‎http://example.com/stream1.m3u8
+‎
+‎#EXTINF:-1 tvg-id="channel2" tvg-name="Channel 2" group-title="Sports",Channel 2
+‎http://example.com/stream2.m3u8
+‎```
